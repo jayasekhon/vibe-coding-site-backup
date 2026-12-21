@@ -1,48 +1,48 @@
 [
   {
     "name": "Claude Code",
-    "github_repo_count": 150760.0,
-    "github_growth_pct": 5.8,
-    "hn_comments": 626.0,
-    "hn_growth_pct": -17.7,
+    "github_repo_count": 158496.0,
+    "github_growth_pct": 5.1,
+    "hn_comments": 670.0,
+    "hn_growth_pct": 7.0,
     "trends_interest": 34.0,
-    "vscode_installs": 32288281.0,
-    "vscode_growth_pct": 1.5
+    "vscode_installs": 32652408.0,
+    "vscode_growth_pct": 1.1
   },
   {
     "name": "Codex",
-    "github_repo_count": 64525.0,
-    "github_growth_pct": 6.3,
-    "hn_comments": 70.0,
-    "hn_growth_pct": 34.6,
+    "github_repo_count": 68935.0,
+    "github_growth_pct": 6.8,
+    "hn_comments": 67.0,
+    "hn_growth_pct": -4.3,
     "trends_interest": 30.0,
-    "vscode_installs": 17760952.0,
-    "vscode_growth_pct": 1.4
+    "vscode_installs": 18031720.0,
+    "vscode_growth_pct": 1.5
   },
   {
     "name": "Cursor",
-    "github_repo_count": 508.0,
-    "github_growth_pct": -1.2,
-    "hn_comments": 20.0,
-    "hn_growth_pct": -54.5,
+    "github_repo_count": 511.0,
+    "github_growth_pct": 0.6,
+    "hn_comments": 15.0,
+    "hn_growth_pct": -25.0,
     "trends_interest": null,
     "vscode_installs": null,
     "vscode_growth_pct": null
   },
   {
     "name": "GitHub Copilot",
-    "github_repo_count": 5500.0,
-    "github_growth_pct": 4.7,
-    "hn_comments": 30.0,
-    "hn_growth_pct": 15.4,
+    "github_repo_count": 5810.0,
+    "github_growth_pct": 5.6,
+    "hn_comments": 17.0,
+    "hn_growth_pct": -43.3,
     "trends_interest": 21.0,
-    "vscode_installs": 79701055.0,
+    "vscode_installs": 79785622.0,
     "vscode_growth_pct": 0.1
   },
   {
     "name": "Windsurf",
     "github_repo_count": 6.0,
-    "github_growth_pct": -14.3,
+    "github_growth_pct": 0.0,
     "hn_comments": 0.0,
     "hn_growth_pct": null,
     "trends_interest": 4.0,
@@ -64,7 +64,7 @@
     "github_repo_count": null,
     "github_growth_pct": null,
     "hn_comments": 6.0,
-    "hn_growth_pct": -14.3,
+    "hn_growth_pct": 0.0,
     "trends_interest": 3.0,
     "vscode_installs": null,
     "vscode_growth_pct": null
@@ -74,7 +74,7 @@
     "github_repo_count": null,
     "github_growth_pct": null,
     "hn_comments": 33.0,
-    "hn_growth_pct": 6.5,
+    "hn_growth_pct": 0.0,
     "trends_interest": 39.0,
     "vscode_installs": null,
     "vscode_growth_pct": null
