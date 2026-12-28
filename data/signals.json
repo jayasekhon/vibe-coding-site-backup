@@ -1,42 +1,42 @@
 [
   {
     "name": "Claude Code",
-    "github_repo_count": 158496.0,
-    "github_growth_pct": 5.1,
-    "hn_comments": 670.0,
-    "hn_growth_pct": 7.0,
+    "github_repo_count": 168331.0,
+    "github_growth_pct": 6.2,
+    "hn_comments": 875.0,
+    "hn_growth_pct": 30.6,
     "trends_interest": 34.0,
-    "vscode_installs": 32652408.0,
-    "vscode_growth_pct": 1.1
+    "vscode_installs": 33032484.0,
+    "vscode_growth_pct": 1.2
   },
   {
     "name": "Codex",
-    "github_repo_count": 68935.0,
-    "github_growth_pct": 6.8,
-    "hn_comments": 67.0,
-    "hn_growth_pct": -4.3,
+    "github_repo_count": 74409.0,
+    "github_growth_pct": 7.9,
+    "hn_comments": 87.0,
+    "hn_growth_pct": 29.9,
     "trends_interest": 30.0,
-    "vscode_installs": 18031720.0,
-    "vscode_growth_pct": 1.5
+    "vscode_installs": 18231972.0,
+    "vscode_growth_pct": 1.1
   },
   {
     "name": "Cursor",
-    "github_repo_count": 511.0,
-    "github_growth_pct": 0.6,
-    "hn_comments": 15.0,
-    "hn_growth_pct": -25.0,
+    "github_repo_count": 515.0,
+    "github_growth_pct": 0.8,
+    "hn_comments": 25.0,
+    "hn_growth_pct": 66.7,
     "trends_interest": null,
     "vscode_installs": null,
     "vscode_growth_pct": null
   },
   {
     "name": "GitHub Copilot",
-    "github_repo_count": 5810.0,
-    "github_growth_pct": 5.6,
-    "hn_comments": 17.0,
-    "hn_growth_pct": -43.3,
+    "github_repo_count": 6060.0,
+    "github_growth_pct": 4.3,
+    "hn_comments": 25.0,
+    "hn_growth_pct": 47.1,
     "trends_interest": 21.0,
-    "vscode_installs": 79785622.0,
+    "vscode_installs": 79862149.0,
     "vscode_growth_pct": 0.1
   },
   {
@@ -73,8 +73,8 @@
     "name": "Lovable",
     "github_repo_count": null,
     "github_growth_pct": null,
-    "hn_comments": 33.0,
-    "hn_growth_pct": 0.0,
+    "hn_comments": 19.0,
+    "hn_growth_pct": -42.4,
     "trends_interest": 39.0,
     "vscode_installs": null,
     "vscode_growth_pct": null
